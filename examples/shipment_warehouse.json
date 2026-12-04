@@ -1,0 +1,8 @@
+{
+  "name": "shipment_warehouse",
+  "child_table": "shipments",
+  "child_columns": ["warehouse_region", "warehouse_code"],
+  "parent_table": "warehouses",
+  "parent_columns": ["region", "code"],
+  "key_column": "id"
+}
